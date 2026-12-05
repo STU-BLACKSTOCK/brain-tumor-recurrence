@@ -1,0 +1,16 @@
+# OPTIONAL - heavy ML / imaging dependencies. Not needed to run the app foundation.
+# Install selectively, ideally on Colab / cloud GPU (see ML_IMPLEMENTATION_GUIDE.md).
+# torch, torchvision          # install with the correct CUDA build from pytorch.org
+# monai
+# nibabel
+# SimpleITK
+# antspyx
+# torchio
+# hd-bet
+# nnunetv2
+# pyradiomics
+# scikit-learn
+# xgboost
+# shap
+# grad-cam
+# scikit-survival

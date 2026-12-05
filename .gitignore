@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+node_modules/
+frontend/dist/
+# local data - never commit patient data, MRI, weights
+database/*.db
+database/*.db-*
+uploads/*
+reports/*
+ml/data/*
+ml/checkpoints/*
+PKG - MU-Glioma-Post/
+*.nii
+*.nii.gz
+*.dcm
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib
+!**/.gitkeep

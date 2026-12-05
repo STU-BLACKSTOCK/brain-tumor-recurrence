@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  :focus-visible { @apply outline-none ring-2 ring-navy-600/40 ring-offset-1 ring-offset-paper; }
+}
+@layer components {
+  .input { @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-ink-muted
+    transition-colors focus:border-navy-600 focus:outline-none focus:ring-2 focus:ring-navy-600/15 disabled:bg-paper disabled:text-ink-muted; }
+  .th { @apply px-4 py-2.5 text-left text-xs font-medium uppercase tracking-wide text-ink-muted; }
+  .td { @apply px-4 py-3 text-sm; }
+}
+@keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: fade-in .25s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .fade-in { animation: none; } * { transition-duration: 0s !important; } }

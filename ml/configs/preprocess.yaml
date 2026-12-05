@@ -1,0 +1,30 @@
+# Preprocessing configuration shared between offline training and backend serving.
+orientation: RAS
+target_spacing_mm: [1.0, 1.0, 1.0]
+intensity:
+  method: zscore_in_brain_mask
+  clip_percentiles: [0.5, 99.5]
+  skip_modalities: [ADC, PERFUSION]
+crop:
+  size: [96, 96, 96]
+  margin_mm: 8.0
+
+# Dataset-specific defaults (do not repeat steps already performed by the provider)
+datasets:
+  rhuh_gbm:
+    already_registered: true
+    already_skull_stripped: true
+    already_zscored_modalities: [T1, T1ce, T2, FLAIR]
+    label_map:
+      NCR_NET: 1
+      EDEMA_SNFH: 2
+      ET: 3
+  mu_glioma_post:
+    already_registered: false
+    already_skull_stripped: true
+    already_zscored_modalities: []
+    label_map:
+      NCR_NET: 1
+      EDEMA_SNFH: 2
+      ET: 3
+      CAVITY: 4

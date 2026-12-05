@@ -1,0 +1,18 @@
+# PyRadiomics extraction configuration (keep binWidth and imageType fixed across train and serving)
+imageType:
+  Original: {}
+featureClass:
+  shape: []
+  firstorder: []
+  glcm: []
+  glrlm: []
+  glszm: []
+  ngtdm: []
+  gldm: []
+setting:
+  binWidth: 25
+  resampledPixelSpacing: null   # volumes are already resampled in Stage 2
+  interpolator: sitkBSpline
+  correctMask: true
+  force2D: false
+  minimumROIVoxelCount: 10

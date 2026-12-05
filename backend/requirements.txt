@@ -1,0 +1,7 @@
+# Lightweight core - enough to run the API, upload validation and demo mode.
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.3
+sqlalchemy>=2.0
+python-multipart>=0.0.9
